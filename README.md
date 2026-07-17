@@ -6,9 +6,7 @@ An interactive **Supply Chain Risk Analytics Dashboard** built using **MySQL** a
 
 ## Dashboard Preview
 
-> Replace the image below with your dashboard screenshot.
-
-![Dashboard Preview](Images/dashboard.png)
+![Dashboard Preview](images/dashboard.png)
 
 ---
 
